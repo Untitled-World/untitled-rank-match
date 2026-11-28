@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-rank-match",
+  "kind": "rank_match",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:41:38.482956+00:00",
+  "bundleCount": 3,
+  "fileCount": 3,
+  "totalBytes": 37864,
+  "files": [
+    {
+      "path": "tier/assetbundlename/assetbundleName.png",
+      "bundleName": "rank_match/tier/assetbundlename",
+      "sha256": "0e00cd9173fa48ebe45b426b48d160b4e820d179f885553e01e2f20220e2417e",
+      "size": 1168,
+      "width": 32,
+      "height": 128
+    },
+    {
+      "path": "tier/gradeassetbundlename/gradeAssetbundleName.png",
+      "bundleName": "rank_match/tier/gradeassetbundlename",
+      "sha256": "0538f8b630cace3449b955bf67c2a5700578706e9dc134457068571007a3aa80",
+      "size": 28213,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "path": "tier/tierassetbundlename/tierAssetbundleName.png",
+      "bundleName": "rank_match/tier/tierassetbundlename",
+      "sha256": "23c92c9c6d9c62c08e62368fe82af3b69c0d4bbb3bb4512fdcf6c32ecdb1e8d4",
+      "size": 8483,
+      "width": 128,
+      "height": 128
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/rank_match/tier/assetbundlename",
+      "bundleName": "rank_match/tier/assetbundlename",
+      "sha256": "2d5b69f1737d74a1a3f2fffea2207c7557ef88dd80d6ce39527c5857011d9fe3",
+      "size": 2821
+    },
+    {
+      "path": "bundles/rank_match/tier/gradeassetbundlename",
+      "bundleName": "rank_match/tier/gradeassetbundlename",
+      "sha256": "762278fd656091f6af7ddbc48f054d3d4506abfae62af78efc18368cdc97a363",
+      "size": 17894
+    },
+    {
+      "path": "bundles/rank_match/tier/tierassetbundlename",
+      "bundleName": "rank_match/tier/tierassetbundlename",
+      "sha256": "f7c836ed166a3fd9ecb4cd6f7cbffd5ada56dd84675e75cad10baba21519ad1d",
+      "size": 7491
+    }
+  ],
+  "bundleBytes": 28206
+}
